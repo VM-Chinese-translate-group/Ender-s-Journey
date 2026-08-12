@@ -1,0 +1,52 @@
+{
+  "item.beyondtheendcompass.compass_bygonenether_catacomb": "§5Lost Compass",
+  "item.beyondtheendcompass.compass_cataclysm_ancient_factory": "§5Mechanical Compass",
+  "item.beyondtheendcompass.compass_cataclysm_burning_arena": "§5Fiery Compass",
+  "item.beyondtheendcompass.compass_cataclysm_cursed_pyramid": "§5Sandy Compass",
+  "item.beyondtheendcompass.compass_cataclysm_ruined_citadel": "§5Nameless Compass",
+  "item.beyondtheendcompass.compass_cataclysm_soul_black_smith": "§5Molten Compass",
+  "item.beyondtheendcompass.compass_cataclysm_sunken_city": "§5Submersible Compass",
+  "item.beyondtheendcompass.compass_dungeons_arise_coliseum": "§5Gladius Compass",
+  "item.beyondtheendcompass.compass_minecraft_ancient_city": "§5Deepness Compass",
+  "item.beyondtheendcompass.compass_minecraft_bastion_remnant": "§5Bulwark Compass",
+  "item.beyondtheendcompass.compass_dungeons_enhanced_jungle_monument": "§5Jungle Compass",
+  "item.beyondtheendcompass.compass_cataclysm_frosted_prison": "§5Frosted Compass",
+
+  "tooltip.beyondtheendcompass.catacomb.1": "§8An unpleasant cold envelops it.",
+  "tooltip.beyondtheendcompass.catacomb.2": "§3Points to Catacombs.",
+
+  "tooltip.beyondtheendcompass.ancient_factory.1": "§8Sounds like an old clock.",
+  "tooltip.beyondtheendcompass.ancient_factory.2": "§3Points to Ancient Factory.",
+
+  "tooltip.beyondtheendcompass.burning_arena.1": "§8Lead you towards me. Come.",
+  "tooltip.beyondtheendcompass.burning_arena.2": "§3Points to Burning Arena City.",
+
+  "tooltip.beyondtheendcompass.cursed_pyramid.1": "§8Touching it makes you thirsty.",
+  "tooltip.beyondtheendcompass.cursed_pyramid.2": "§3Points to Cursed Pyramid.",
+
+  "tooltip.beyondtheendcompass.ruined_citadel.1": "§8Feels weightless and empty.",
+  "tooltip.beyondtheendcompass.ruined_citadel.2": "§3Points to Ruined Citadel.",
+
+  "tooltip.beyondtheendcompass.soul_black_smith.1": "§8Is there something burning...? Ouch!",
+  "tooltip.beyondtheendcompass.soul_black_smith.2": "§3Points to Soul Black Smith.",
+
+  "tooltip.beyondtheendcompass.sunken_city.1": "§8Conveniently waterproof.",
+  "tooltip.beyondtheendcompass.sunken_city.2": "§3Points to Sunken City.",
+
+  "tooltip.beyondtheendcompass.coliseum.1": "§8All roads lead to Rome.",
+  "tooltip.beyondtheendcompass.coliseum.2": "§3Points to Coliseum.",
+
+  "tooltip.beyondtheendcompass.ancient_city.1": "§8Not light source included.",
+  "tooltip.beyondtheendcompass.ancient_city.2": "§3Points to Ancient City.",
+
+  "tooltip.beyondtheendcompass.jungle_monument.1": "§8The air smells damp and earthy.",
+  "tooltip.beyondtheendcompass.jungle_monument.2": "§3Points to Jungle Monument.",
+
+  "tooltip.beyondtheendcompass.bastion_remnant.1": "§8If you smell a lot of pork, run.",
+  "tooltip.beyondtheendcompass.bastion_remnant.2": "§3Points to Bastion Remnant.",
+
+  "message.beyondtheendcompass.structure_not_exist": "This structure does not exist.",
+  "message.beyondtheendcompass.searching": "Searching...",
+  "message.beyondtheendcompass.found": "Structure located.",
+  "message.beyondtheendcompass.not_found": "No structure could be found."
+}

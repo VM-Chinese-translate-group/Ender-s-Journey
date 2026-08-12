@@ -1,0 +1,19 @@
+{
+    "beyondtheend_backpacked.backpack.bamboo_basket_custom.unlock": "Feed Bamboo to 1 different Pandas to unlock this backpack",
+    "beyondtheend_backpacked.backpack.rocket_custom.unlock": "Explore an End City to unlock this backpack",
+    "beyondtheend_backpacked.backpack.mini_chest.unlock": "Find 1 unopened Buried Treasure Chests to unlock this backpack",
+    "beyondtheend_backpacked.backpack.trash_can.unlock": "Recycle food and plants in a Composter 10 times to unlock this backpack",
+    "beyondtheend_backpacked.backpack.honey_jar.unlock": "Gather 5 Honey Bottles to unlock this backpack",
+    "beyondtheend_backpacked.backpack.turtle_shell_custom.unlock": "Collect 5 turtle scutes to unlock this backpack",
+    "beyondtheend_backpacked.backpack.cardboard_box.unlock": "Chop 10 Logs to unlock this backpack",
+    "beyondtheend_backpacked.backpack.sheep_plush.unlock": "Shear 10 Sheep to unlock this backpack",
+    "beyondtheend_backpacked.backpack.wandering_bag_custom.unlock": "Explore a Winter Wagon to unlock this backpack",
+    "beyondtheend_backpacked.backpack.piglin_pack.unlock": "Explore a Bastion Remnant to unlock this backpack",
+    "beyondtheend_backpacked.backpack.end_crystal.unlock": "Travel to The End for the first time to unlock this backpack",
+    "beyondtheend_backpacked.backpack.cogwheel_custom.unlock": "Explore a Tinker's Workshop to unlock this backpack",
+    "backpacked.backpack.bamboo_basket_custom": "Bamboo Basket",
+    "backpacked.backpack.turtle_shell_custom": "Turtle Shell",
+    "backpacked.backpack.rocket_custom": "Rocket",
+    "backpacked.backpack.wandering_bag_custom": "Wandering Bag",
+    "backpacked.backpack.cogwheel_custom": "Cogwheel"
+}
